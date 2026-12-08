@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-- Repository URL: [GitHub Repository](#https://github.com/UmutYuca/product-preview-card-component)
-- Live Site URL: [Live Demo](#https://product-preview-card-component-one-sable.vercel.app/)
+- Repository URL: [GitHub Repository](https://github.com/UmutYuca/product-preview-card-component)
+- Live Site URL: [Live Demo](https://product-preview-card-component-one-sable.vercel.app/)
 
 ## My process
 
