@@ -1,0 +1,111 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green-500: hsl(158, 36%, 37%);
+    --green-700: hsl(158, 42%, 18%);
+    --soft-dark: hsl(212, 21%, 14%);
+    --grey: hsl(228, 12%, 48%);
+    --cream: hsl(30, 38%, 92%);
+    --white: hsl(0, 0%, 100%);
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background-color: var(--cream);
+    display: grid;
+    place-items: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+.category, 
+.description,
+.ex-price {
+    color: var(--grey);
+}
+
+.title,
+.current-price {
+    font-family: "Fraunces", serif;
+}
+
+.container {
+    width: calc(100% - 1.5rem);
+    max-width: 26rem;
+    background-color: var(--white);
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.category {
+    font-size: 0.75rem;
+    letter-spacing: 0.3125rem;
+    text-transform: uppercase;
+}
+
+.title { 
+    font-size: 2rem;
+    line-height: 1.1;
+    color: var(--soft-dark);
+}
+
+.description {
+    line-height: 1.5;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.current-price {
+    color: var(--green-500);
+    font-size: 2rem;
+}
+
+.ex-price {
+    font-size: 0.75rem;
+}
+
+.add-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--green-500);
+    color: var(--white);
+    font: inherit;
+    font-weight: 700;
+    padding: 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease ;
+}
+
+.add-btn:hover,
+.add-btn:focus-visible {
+    background-color: var(--green-700);
+}
